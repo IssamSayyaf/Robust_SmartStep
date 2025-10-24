@@ -1,0 +1,9 @@
+onnx==1.16.1
+scipy==1.13.1
+keras==3.3.3
+tf2onnx==1.16.1
+onnxruntime==1.18.0
+matplotlib==3.9.0
+tensorflow==2.16.1
+pandas==2.2.2
+numpy==1.26.4

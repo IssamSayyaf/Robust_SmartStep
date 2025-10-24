@@ -1,0 +1,1 @@
+changing the hands, between right and left, walk on street, pavment, zigzag way

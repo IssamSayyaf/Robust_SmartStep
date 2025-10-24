@@ -1,0 +1,8 @@
+/* Adjust the logo position and size */
+#projectlogo {
+position: absolute;
+top: 10px;
+right: 10px; /* Position the logo 10px from the right */
+height: 55px; /* Adjust height to your needs */
+width: auto; /* Maintains aspect ratio */
+}
